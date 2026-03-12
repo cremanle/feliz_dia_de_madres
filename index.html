@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Día de las Madres - Cremanle</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(180deg,#fff5f6,#ffe9ec);
+color:#444;
+overflow-x:hidden;
+}
+
+/* contenedor */
+.container{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+text-align:center;
+}
+
+/* logo */
+.logo{
+width:140px;
+margin-bottom:10px;
+animation:fadeIn 2s ease;
+}
+
+/* titulo */
+h1{
+font-family:'Great Vibes',cursive;
+font-size:55px;
+color:#e96a7d;
+margin:10px 0;
+}
+
+/* subtitulo */
+.sub{
+font-size:18px;
+color:#777;
+margin-bottom:40px;
+}
+
+/* carta */
+.card{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 40px rgba(0,0,0,0.08);
+text-align:left;
+line-height:1.8;
+font-size:16px;
+animation:fadeUp 2s ease;
+}
+
+/* firma */
+.firma{
+margin-top:25px;
+font-weight:600;
+color:#e96a7d;
+}
+
+/* decoraciones flotantes */
+.flower{
+position:fixed;
+bottom:-50px;
+font-size:22px;
+animation:float linear infinite;
+opacity:.6;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+/* animaciones */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(-20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* footer */
+.footer{
+margin-top:30px;
+font-size:14px;
+color:#888;
+}
+
+/* responsive */
+@media(max-width:600px){
+
+h1{
+font-size:42px;
+}
+
+.card{
+font-size:15px;
+padding:25px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="logo.jpg" class="logo">
+
+<h1>Feliz Día de las Madres</h1>
+
+<p class="sub">Con cariño de parte de Cremanle</p>
+
+<div class="card">
+
+<p>
+Hoy queremos dedicar unas palabras a todas las madres que con amor, paciencia y dedicación hacen del mundo un lugar mejor.
+</p>
+
+<p>
+Ser madre es un acto diario de amor infinito. Es cuidar, enseñar, acompañar y dar siempre lo mejor de sí, incluso en los momentos más difíciles.
+</p>
+
+<p>
+Las madres son quienes llenan nuestros días de ternura, quienes nos levantan cuando caemos y quienes celebran cada uno de nuestros logros como si fueran propios.
+</p>
+
+<p>
+En <strong>Cremanle</strong> queremos agradecerles por su fuerza, su dulzura y por el amor tan grande que entregan cada día.
+</p>
+
+<p>
+Que este Día de las Madres esté lleno de sonrisas, abrazos sinceros y momentos inolvidables junto a quienes más aman.
+</p>
+
+<p>
+Porque una madre merece no solo un día…  
+sino toda una vida de reconocimiento, cariño y felicidad.
+</p>
+
+<div class="firma">
+Con cariño,<br>
+Equipo Cremanle 💖
+</div>
+
+</div>
+
+<div class="footer">
+© Cremanle
+</div>
+
+</div>
+
+<script>
+
+/* flores flotantes */
+
+for(let i=0;i<25;i++){
+
+let flower=document.createElement("div");
+
+flower.className="flower";
+
+flower.innerHTML="🌸";
+
+flower.style.left=Math.random()*100+"vw";
+
+flower.style.fontSize=(Math.random()*20+15)+"px";
+
+flower.style.animationDuration=(Math.random()*5+6)+"s";
+
+document.body.appendChild(flower);
+
+}
+
+</script>
+
+</body>
+</html>
